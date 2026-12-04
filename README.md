@@ -78,7 +78,7 @@ Knowledge Distillation*
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=245a91&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=20&fontColor=ffffff"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1E3A5F&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=20&fontColor=ffffff&fontAlignY=75"/>
 </p>
 
 <p align="center">
