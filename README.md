@@ -71,14 +71,10 @@ Model Safety in Eating Disorder-Related Conversations*
 Detection of Toxic Language Through Task-Oriented
 Knowledge Distillation*
 
-## GitHub Statistics
+## Tech Stack
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ducdeptry&show_icons=true&theme=github_dark&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ducdeptry&theme=github-dark&hide_border=true"/>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,git,github,linux,arch&theme=dark"/>
 </p>
 
 <p align="center">
